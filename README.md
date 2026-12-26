@@ -35,3 +35,12 @@ This project focuses on analyzing a Music Online Store database using MySQL and 
 
 ## Conclusion
 This project helped me understand how SQL and Power BI can be used together to transform raw data into meaningful business insights.
+
+## Dashboard Preview
+
+### Page 1 – Overview
+![Overview](Screenshots/overview.png)
+
+### Page 2 – Music Insights
+![Music Insights](Screenshots/music-insights.png)
+
